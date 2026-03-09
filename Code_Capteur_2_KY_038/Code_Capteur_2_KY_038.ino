@@ -1,5 +1,5 @@
 #define BLYNK_TEMPLATE_ID   "TMPL2oqDm646Y"
-#define BLYNK_TEMPLATE_NAME "Zonr Sensible"
+#define BLYNK_TEMPLATE_NAME "Zonr sensible"
 #define BLYNK_AUTH_TOKEN    "UK58nwex5UN1VoXbCS-DTH5MS_JUH9rf"
 
 
